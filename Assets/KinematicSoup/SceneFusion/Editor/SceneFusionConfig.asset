@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb5c93984770e6a4093a09cfc48b7bdf, type: 3}
+  m_Name: SceneFusionConfig
+  m_EditorClassIdentifier: 
+  m_version:
+    m_major: 2
+    m_minor: 0
+    m_revision: 5
+    m_prerelease: 
+    m_build: 0
+  m_serverVersion:
+    m_major: 2
+    m_minor: 5
+    m_revision: 4
+    m_prerelease: 
+    m_build: 0
+  Debug: 1
+  LastVersion: 2.0.5
+  ShowGettingStartedScreen: 1
+  m_syncMaterials: 1
+  m_syncPrefabs: 1
+  UI:
+    ShowUserCameras: 1
+    m_showLockShaders: 1
+    m_oldShowLockShaders: 1
+    m_showUserTerrainBrushes: 1
+    m_oldShowUserTerrainBrushes: 1
+    m_hierarchyIconOffset: 0
+    m_oldHierarchyIconOffset: 0
+    m_projectBrowserIconOffset: {x: 0, y: 0}
+    m_oldProjectBrowserIconOffset: {x: 0, y: 0}
+  Network:
+    Timeout: 30
+    ReceiveBufferSize: 1024
+  Performance:
+    PropertySyncRate: 10
+    m_oldPropertySyncRate: 10
+    TerrainSyncRate: 2
+  Logging:
+    ObjectEventLogging: 0
+    m_level: 2
+    m_oldLevel: 2
+    LogHistorySize: 5
+    m_verbose: 0
+    m_oldVerbose: 0
