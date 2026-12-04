@@ -1,15 +1,20 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class mainmenuscript : MonoBehaviour
+public class MainMenu : MonoBehaviour
 {
-    public void LoadScene(string sceneName)
+    //Load Scene
+    public void Play()
     {
-        SceneManager.LoadScene(sceneName);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 
-    public void QuitGame()
+    //Quit Game
+    public void Quit()
     {
         Application.Quit();
+        Debug.Log("The Player has Quit the game");
     }
 }
