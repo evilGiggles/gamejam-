@@ -8,12 +8,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Chloe.unity
     guid: 27d680bf11af80e46b083e7820dd503a
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/mainmenu.unity
     guid: e8ccfaf3f050956468d5d3239c984e26
+  - enabled: 1
+    path: Assets/Scenes/main menu.unity
+    guid: 686c7d13c2134f14ca25a4ee4c1cfc8d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
