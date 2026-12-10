@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlayerController : MonoBehaviour
 {
     public float moveSpeed = 70f;
-    public float sprintSpeed = 8f;
+    public float sprintSpeed = 0f;
     public float jumpHeight = 5f;
     public float gravity = -20f;
     private int jumpsRemaining = 2;
