@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 8390b9db58be4cfa9a9213c462d3b8be
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301202
+  packageName: Simple Visual Dialogue Editor
+  packageVersion: 1.3
+  assetPath: Assets/Visual-Dialogue-Editor/Editor/DialogueSettingsWindow.cs
+  uploadId: 1032164
